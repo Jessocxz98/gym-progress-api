@@ -27,3 +27,10 @@ curl http://localhost:8000/lifts
 
 # Delete a lift:
 curl -X DELETE http://localhost:8000/lifts/1 
+```
+
+## Run with Docker
+
+```bash
+docker build -t gym-progress-api .
+docker run -p 8000:8000 gym-progress-api
